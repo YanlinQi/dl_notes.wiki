@@ -1,6 +1,7 @@
 When I try:
 
 `  import torchvision.models as models`
+
   `model = models.ResNet50(pretrained=True)`
  
 '''
@@ -10,6 +11,7 @@ ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed (_ssl.c
 
 solution：
 '''
+
 `  import torchvision.models as models`
   
   `import ssl`
