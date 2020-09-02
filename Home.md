@@ -1,19 +1,19 @@
-raise error:
+## url error with python3:
 
-ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed (_ssl.c:847)
-When I try:
+Raise error: ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed (_ssl.c:847)
 
-> `  import torchvision.models as models`
+when I try to load pretrained ResNet50 by python3.6:
 
->   `model = models.ResNet50(pretrained=True)`
+> `import torchvision.models as models`
 
-solution：
-'''
+> `model = models.ResNet50(pretrained=True)`
 
-> `  import torchvision.models as models`
+## the solution is to add two-line codes as follows：
+
+> `import torchvision.models as models`
 >   
->   `import ssl`
+> `import ssl`
 >   
->   `ssl._create_default_https_context = ssl._create_unverified_context`
-  
-  `model = models.ResNet50(pretrained=True)`
+> `ssl._create_default_https_context = ssl._create_unverified_context`
+>  
+> `model = models.ResNet50(pretrained=True)`
