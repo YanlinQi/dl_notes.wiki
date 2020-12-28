@@ -2,7 +2,7 @@
 
 #### Raise error: ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed (_ssl.c:847)
 
-when I try to load pretrained ResNet50 by python3.6:
+Failures occurred when tried to load pretrained ResNet50 by python3.6:
 
 > `import torchvision.models as models`
 
